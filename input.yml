@@ -8,7 +8,6 @@ projects:
   - path: eventuate-foundation/eventuate-common-zookeeper
   - path: eventuate-foundation/eventuate-common-database
   - path: eventuate-foundation/eventuate-common-eventuate-local
-  - path: eventuate-foundation/eventuate-common
   - path: eventuate-foundation/eventuate-common-quarkus
   - path: eventuate-foundation/eventuate-common-messaging
   - path: eventuate-foundation/eventuate-messaging-activemq
