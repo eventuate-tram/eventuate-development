@@ -1,6 +1,13 @@
 projects:
   - path: eventuate-foundation/eventuate-plugins-gradle
   - path: eventuate-clients/eventuate-util
+  - path: eventuate-foundation/eventuate-common-id
+  - path: eventuate-foundation/eventuate-common-json
+  - path: eventuate-foundation/eventuate-common-coordination-leadership
+  - path: eventuate-foundation/eventuate-common-testcontainers
+  - path: eventuate-foundation/eventuate-common-zookeeper
+  - path: eventuate-foundation/eventuate-common-database
+  - path: eventuate-foundation/eventuate-common-eventuate-local
   - path: eventuate-foundation/eventuate-common
   - path: eventuate-foundation/eventuate-common-quarkus
   - path: eventuate-foundation/eventuate-common-messaging
